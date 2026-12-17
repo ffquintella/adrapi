@@ -1,5 +1,18 @@
 ﻿# RELEASE NOTES
 
+## 1.13.5
+
+### Changed — dependency updates
+
+- Update Microsoft.Identity.Client 4.94.0, NLog.Web.AspNetCore 6.3.0,
+  Novell.Directory.Ldap.NETStandard 4.1.0, Swashbuckle.AspNetCore 11.0.1,
+  Microsoft.OpenApi 3.11.1, Microsoft.NET.Test.Sdk 18.13.0, xunit.v3 4.0.4,
+  xunit.runner.visualstudio 4.0.2, Microsoft.Build.Tasks.Core 18.13.1,
+  ReportGenerator 5.6.3 and NuGet.Packaging 8.0.1. No code changes were needed.
+- Packages on the .NET 11 line stay at 10.0.14 while the target is `net10.0`.
+
+Release change and validation record: `docs/releases/1.13.5.md`.
+
 ## 1.13.4
 
 ### Fixed — version response trailing newlines
