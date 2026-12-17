@@ -3,7 +3,7 @@
   <PropertyGroup>
     <Version>1.10.1</Version>
 <LangVersion>12</LangVersion>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <UserSecretsId>d4df32d8-afbc-4a23-89e0-efb4f19f3eda</UserSecretsId>
   </PropertyGroup>
 

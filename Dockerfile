@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 
 LABEL maintainer="Felipe Quintella <felipe@email>"
 LABEL version="0.8.1"
